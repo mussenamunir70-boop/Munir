@@ -1,0 +1,7 @@
+echo "# Munir" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin git@github.com:mussenamunir70-boop/Munir.git
+git push -u origin main
